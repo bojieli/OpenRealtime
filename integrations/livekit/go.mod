@@ -11,7 +11,6 @@ require (
 
 require (
 	github.com/petermattis/goid v0.0.0-20260918085751-abfca077860b // indirect
-	github.com/pion/dtls/v4 v4.0.0-rc.8 // indirect
 	github.com/pion/stun/v4 v4.0.1 // indirect
 	github.com/pion/transport/v5 v5.1.4 // indirect
 )
@@ -87,9 +86,3 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
-
-// LiveKit SDK v2.20.0 uses these forks together for its transport. Go
-// applies replace directives only from the main module, so mirror both here.
-replace github.com/pion/webrtc/v4 => github.com/livekit/webrtc-pion/v4 v4.2.25-warp.3
-
-replace github.com/pion/ice/v4 => github.com/livekit/ice/v4 v4.4.8-warp.4
