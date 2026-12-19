@@ -5,7 +5,7 @@ go 1.26.8
 require (
 	github.com/coder/websocket v1.8.15
 	github.com/livekit/server-sdk-go/v2 v2.20.1
-	github.com/pion/opus v0.1.0
+	github.com/pion/opus v0.2.0
 	github.com/pion/webrtc/v4 v4.2.29
 )
 
